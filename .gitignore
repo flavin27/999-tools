@@ -1,5 +1,18 @@
-*.exe
-.vscode
-*.txt
-*.fsb
+/fsbtext
+/charmap.txt
+build/
+__pycache__/
+*.pyc
 
+*.nds
+*.fsb
+*.dat
+scr/
+etc_orig/
+
+localizacao/
+textos/
+texts/
+
+*.exe
+.vscode/
